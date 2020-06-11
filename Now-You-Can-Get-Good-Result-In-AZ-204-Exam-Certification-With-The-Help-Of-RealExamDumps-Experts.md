@@ -10,5 +10,5 @@ You will have unique for exam material and when you feel that you have mastered 
 
 _**Cerebral Success & Money Back Policy**_
 
-If you are studying through RealExamDumps**[RealExamDumps](https://www.realexamdumps.com/)** then you will have cerebral success without any doubts and you will get definitely shinning grades in your final exam. Dealing with us will give you peace of mind because you will get guaranteed success and also there is money back policy in case of any problem. If you couldn’t get clear your exam just contact with us through email and send us essential information and without any delay, we will repay all your dues and will be transfer to you.
+If you are studying through **[RealExamDumps](https://www.realexamdumps.com/)** then you will have cerebral success without any doubts and you will get definitely shinning grades in your final exam. Dealing with us will give you peace of mind because you will get guaranteed success and also there is money back policy in case of any problem. If you couldn’t get clear your exam just contact with us through email and send us essential information and without any delay, we will repay all your dues and will be transfer to you.
 
